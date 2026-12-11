@@ -2,13 +2,13 @@ module github.com/rwunderer/hcloud-private-fip-controller
 
 go 1.26.10
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/hetznercloud/hcloud-go/v2 v2.54.0
 	gopkg.in/yaml.v3 v3.0.1
-	k8s.io/apimachinery v0.37.3
-	k8s.io/client-go v0.37.3
+	k8s.io/apimachinery v0.37.4
+	k8s.io/client-go v0.37.4
 )
 
 require (
